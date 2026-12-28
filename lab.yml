@@ -7,6 +7,6 @@ build:
   command: npm run build
 services:
   web:
-    start: node server.js
+    start: node server.cjs
     port: 3000
     healthcheck: /health
