@@ -1,0 +1,12 @@
+version: 1
+name: memory-tracker
+runtime: node22
+size: small
+build:
+  install: npm ci
+  command: npm run build
+services:
+  web:
+    start: node dist/server.js
+    port: 3000
+    healthcheck: /health
